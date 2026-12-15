@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Sonusario's Selects</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0d13'/%3E%3Cg fill='none' stroke='%234ea3e8' stroke-width='1' stroke-linejoin='round'%3E%3Cpath d='M8 1 L12 4 L15 8 L12 12 L8 15 L4 12 L1 8 L4 4 Z'/%3E%3Cpath d='M8 1 L8 5 L15 8 M8 5 L1 8 M8 5 L8 11 M1 8 L8 11 L15 8 M8 11 L8 15 M4 4 L8 5 L12 4 M4 12 L8 11 L12 12'/%3E%3C/g%3E%3C/svg%3E">
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            max-width: 650px;
+            max-width: 980px;
             margin: 0 auto;
-            padding: 4rem 2rem;
+            padding: 3rem 1.25rem;
         }
         header {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2.5rem;
         }
         h1 {
             font-size: 2rem;
@@ -25,35 +25,46 @@
         header p {
             color: #666;
         }
-        .project {
-            margin-bottom: 2.5rem;
-            border-bottom: 1px solid #eaeaea;
-            padding-bottom: 1.5rem;
+        main {
+            display: grid;
+            gap: 2.5rem;
         }
-        .project:last-child {
-            border-bottom: none;
+        section h2 {
+            font-size: 1.1rem;
+            margin: 0 0 1rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid #eaeaea;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.75rem 1.5rem;
         }
         .project img {
+            display: block;
             width: 100%;
-            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            object-position: top;
             border-radius: 6px;
             border: 1px solid #ddd;
-            margin-bottom: 1rem;
+            margin-bottom: 0.6rem;
         }
-        .project h2 {
-            font-size: 1.25rem;
-            margin-bottom: 0.5rem;
+        .project h3 {
+            font-size: 1rem;
+            margin: 0 0 0.2rem;
         }
-        .project h2 a {
+        .project h3 a {
             color: #0366d6;
             text-decoration: none;
         }
-        .project h2 a:hover {
+        .project h3 a:hover {
             text-decoration: underline;
         }
         .project p {
             color: #555;
             margin: 0;
+            font-size: 0.92rem;
         }
         footer {
             margin-top: 3rem;
@@ -99,160 +110,81 @@
     </header>
 
     <main>
-        <div class="project">
-            <a href="https://sonusario.github.io/normalized_daylight_clock/">
-                <img src="assets/Screenshot_daylight_normalized_clock.png" alt="Screenshot of Daylight Clock">
-            </a>
-            <h2><a href="https://sonusario.github.io/normalized_daylight_clock/">Daylight Clock</a></h2>
-            <p>A clock where sunrise is always 6:00 AM and sunset is always 6:00 PM:</p>
-            <ul>
-                <li>Hours stretch or shrink with the real length of the day and night</li>
-                <li>Pick a place by device location, search, or turning a globe under crosshairs</li>
-                <li>Installable app that works offline</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/moire_explore/">
-                <img src="assets/Screenshot_moire_explore.png" alt="Screenshot of Moiré Exploré">
-            </a>
-            <h2><a href="https://sonusario.github.io/moire_explore/">Moiré Exploré</a></h2>
-            <p>Layer two patterns and watch moiré interference fringes appear as they move:</p>
-            <ul>
-                <li>Pick from preset patterns (lines, grids, circles, spirals, dots...) or draw your own tile</li>
-                <li>Set each layer's colour, opacity, and blend mode</li>
-                <li>Drag, rotate, and scale a layer by hand, or animate it with presets or a drawn path</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/Probabilistic-Cellular-Automaton/">
-                <img src="assets/Screenshot_Probabilistic-Cellular-Automaton.png" alt="Screenshot of Probabilistic Cellular Automaton">
-            </a>
-            <h2><a href="https://sonusario.github.io/Probabilistic-Cellular-Automaton/">Probabilistic-Cellular-Automaton</a></h2>
-            <p>An extended variant of Conway's Game of Life, incorporating controls for:</p>
-            <ul>
-                <li>Setting the probabilities of the rules for cell evolution</li>
-                <li>Changing neighborhood configurations</li>
-                <li>Drawing tools</li>
-                <li>Neighborhood depletion mechanics</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/OpColorGraph">
-                <img src="assets/Screenshot_OpColorGraph.png" alt="Screenshot of OpColorGraph">
-            </a>
-            <h2><a href="https://sonusario.github.io/OpColorGraph">OpColorGraph</a></h2>
-            <p>
-                Have you ever taken a function, added a constant to it controled by a slider, and observed how the line changes when sliding it back and forth?
-                Well, now you can view all the changes at the same time, with the difference represented as a shift in hue.
-            </p>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/IntervalTimer/">
-                <img src="assets/Screenshot_IntervalTimer.png" alt="Screenshot of IntervalTimer">
-            </a>
-            <h2><a href="https://sonusario.github.io/IntervalTimer/">IntervalTimer</a></h2>
-            <p>Interval timer with a simple core I can get behind:</p>
-            <ul>
-                <li>Create a workout and add intervals</li>
-                <li>Set interval durations</li>
-                <li>Add or draw images, or add video to serve as instructionals for intervals</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/physical_fitness_progression_paths/">
-                <img src="assets/Screenshot_physical_fitness_progression_paths.png" alt="Screenshot of Physical Fitness Progression Paths">
-            </a>
-            <h2><a href="https://sonusario.github.io/physical_fitness_progression_paths/">Physical Fitness Progression Paths</a></h2>
-            <p>A training calculator that maps your way toward elite endurance, strength and power:</p>
-            <ul>
-                <li>Pick an athlete type, then enter conditioning tests, injuries and body stats</li>
-                <li>Get stage-by-stage paths, weekly sessions, fuel, sleep and recovery, all adjusting live</li>
-                <li>Gate tests stand in for competitions, and sessions export to IntervalTimer</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/build_your_own_idle_game_in_godot/">
-                <img src="assets/Screenshot_build_your_own_idle_game_in_godot.png" alt="Screenshot of Build Your Own Idle Game in Godot">
-            </a>
-            <h2><a href="https://sonusario.github.io/build_your_own_idle_game_in_godot/">Build Your Own Idle Game in Godot</a></h2>
-            <p>A click-by-click Godot tutorial that takes a novice from an empty project to a published idle game:</p>
-            <ul>
-                <li>Core loop first, then saves, then prestige, achievements, settings, audio and polish</li>
-                <li>Publishing and updating, plus Blender models, music and sound effects</li>
-                <li>Branches to your choices of platforms, stores, art style and more, linking the Godot docs as questions</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/phantom_static/">
-                <img src="assets/Screenshot_phantom_static.png" alt="Screenshot of Phantom Static">
-            </a>
-            <h2><a href="https://sonusario.github.io/phantom_static/">Phantom Static</a></h2>
-            <p>Hide a picture in moving noise: every frame is static, and the image only shows in how frames relate over time:</p>
-            <ul>
-                <li>Presets from snow TV to Naor-Shamir shares, plus stereo modes, tuned with a drag-to-split gamut budget</li>
-                <li>Demo scene, your own video or image, or the camera as the source</li>
-                <li>Attacks that try to recover the picture from still frames, and lossless or WebM/MP4 export</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/computer_science_explorations/">
-                <img src="assets/Screenshot_computer_science_explorations.png" alt="Screenshot of Computer Science Explorations">
-            </a>
-            <h2><a href="https://sonusario.github.io/computer_science_explorations/">Computer Science Explorations</a></h2>
-            <p>Interactive, visual ways into the ideas under computing:</p>
-            <ul>
-                <li>The Chomsky hierarchy: build grammars and automata (DFA/NFA, PDAs, LBAs, Turing machines) and step through them</li>
-                <li>Drag-and-drop editors kept in sync with a postfix scripting language</li>
-                <li>The lambda cube: a live type checker from simple types up to the Calculus of Constructions</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/mini_pwa_engine/">
-                <img src="assets/Screenshot_mini_pwa_engine.png" alt="Screenshot of Mini PWA Engine">
-            </a>
-            <h2><a href="https://sonusario.github.io/mini_pwa_engine/">Mini PWA Engine</a></h2>
-            <p>A visual builder for small progressive web apps, in one dependency-free page:</p>
-            <ul>
-                <li>Lay out components, connect state and data, and say what buttons do in plain steps</li>
-                <li>The app is written as its own plain JavaScript, with no framework, ready for GitHub Pages</li>
-                <li>Also writes web, API and application servers, a database, and a terminal version, when the app needs them</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/frontend_flashing/">
-                <img src="assets/Screenshot_frontend_flashing.png" alt="Screenshot of Frontend Flashing">
-            </a>
-            <h2><a href="https://sonusario.github.io/frontend_flashing/">Frontend Flashing</a></h2>
-            <p>Flashcards for front-end skills, on a path from first tags to an installable progressive web app:</p>
-            <ul>
-                <li>Match a target page by writing HTML, CSS or JavaScript, with live 16:9 and 9:16 previews</li>
-                <li>Cards are generated fresh each time, and graded on the rendered result rather than the code</li>
-                <li>Spaced repetition with Leitner levels on golden-ratio intervals, in path order</li>
-            </ul>
-        </div>
-
-        <div class="project">
-            <a href="https://sonusario.github.io/flashcard_app/">
-                <img src="assets/Screenshot_flashcard_app.png" alt="Screenshot of Flashcards">
-            </a>
-            <h2><a href="https://sonusario.github.io/flashcard_app/">Flashcards</a></h2>
-            <p>A single-file web port of my Godot flashcard app:</p>
-            <ul>
-                <li>Cards can live in any number of decks, written in markdown with images and audio</li>
-                <li>Spaced repetition with Leitner levels on golden-ratio intervals</li>
-                <li>Imports Anki .apkg decks, and ships with the CompTIA Security+ SY0-701 acronyms</li>
-            </ul>
-        </div>
+        <section>
+            <h2>Tools</h2>
+            <div class="grid">
+                <div class="project">
+                    <a href="https://sonusario.github.io/normalized_daylight_clock/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_daylight_normalized_clock.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/normalized_daylight_clock/">Daylight Clock</a></h3>
+                    <p>A clock where sunrise is always 6 AM and sunset always 6 PM, so hours stretch with the real day.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/IntervalTimer/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_IntervalTimer.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/IntervalTimer/">IntervalTimer</a></h3>
+                    <p>Routines of timed intervals with pictures, video, sounds and variants for progressions.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/physical_fitness_progression_paths/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_physical_fitness_progression_paths.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/physical_fitness_progression_paths/">Fitness Paths</a></h3>
+                    <p>Training paths, weekly sessions, meals and recovery that adjust as you enter tests and injuries.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/flashcard_app/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_flashcard_app.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/flashcard_app/">Flashcards</a></h3>
+                    <p>Spaced-repetition flashcards in markdown, with Anki import and Security+ decks.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/mini_pwa_engine/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_mini_pwa_engine.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/mini_pwa_engine/">Mini PWA Engine</a></h3>
+                    <p>Lay out a small installable web app visually and get plain JavaScript, plus servers when needed.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>Learning</h2>
+            <div class="grid">
+                <div class="project">
+                    <a href="https://sonusario.github.io/computer_science_explorations/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_computer_science_explorations.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/computer_science_explorations/">Computer Science Explorations</a></h3>
+                    <p>Guided lessons on automata and grammars, the lambda cube, logic gates, complexity and a small compiler.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/build_your_own_idle_game_in_godot/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_build_your_own_idle_game_in_godot.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/build_your_own_idle_game_in_godot/">Build Your Own Idle Game in Godot</a></h3>
+                    <p>A click-by-click tutorial from an empty Godot project to a published idle game.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/frontend_flashing/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_frontend_flashing.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/frontend_flashing/">Frontend Flashing</a></h3>
+                    <p>Flashcards for HTML, CSS and JavaScript, graded on whether your page matches the target.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>Visual experiments</h2>
+            <div class="grid">
+                <div class="project">
+                    <a href="https://sonusario.github.io/phantom_static/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_phantom_static.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/phantom_static/">Phantom Static</a></h3>
+                    <p>Hide a picture in moving noise that only shows in how frames change over time.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/moire_explore/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_moire_explore.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/moire_explore/">Moiré Exploré</a></h3>
+                    <p>Layer two patterns and move them to watch interference fringes appear.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/Probabilistic-Cellular-Automaton/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_Probabilistic-Cellular-Automaton.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/Probabilistic-Cellular-Automaton/">Probabilistic Cellular Automaton</a></h3>
+                    <p>Game of Life with rule probabilities, custom neighbourhoods and drawing tools.</p>
+                </div>
+                <div class="project">
+                    <a href="https://sonusario.github.io/OpColorGraph/" tabindex="-1" aria-hidden="true"><img src="assets/Screenshot_OpColorGraph.png" alt="" loading="lazy"></a>
+                    <h3><a href="https://sonusario.github.io/OpColorGraph/">OpColorGraph</a></h3>
+                    <p>See every value of a slider at once: a function plotted with the change shown as a shift in hue.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
